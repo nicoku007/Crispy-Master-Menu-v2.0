@@ -31,7 +31,9 @@ Special Modes (Doom / Doom 2)
 
 Multiplayer, Parameters & Demos
 
-• Advanced Multiplayer: Independent options per session (Cooperative, Deathmatch, Deathmatch 2.0, private server, IP, UDP port, server name, and auto-join). Lets you query the Chocolate Doom Master Server or search the local area.
+• Advanced Multiplayer: Independent options per session (Cooperative, Deathmatch, Deathmatch 2.0, private server, IP, UDP port, server name, and auto-join).
+
+• Built-in Server Browser: Search for local or internet servers using the -search and -localsearch parameters. Double-click any server to copy its address and paste it into the "Connect to address" option.
 
 • Simplified Player Name: Reads your crispy-doom.cfg file to change your name from the menu. The code handles the necessary quotation marks (" ") automatically.
 
